@@ -22,5 +22,20 @@ print([[
                         É hora da batalha.
   ]])
 
-print(player.name .. " vs " .. colossus.name)
-utils.printCreature(colossus)
+-- Obter definições da criatura e do jogador
+local boss = colossus
+
+-- Apresentar a criatura
+utils.printCreature(boss)
+
+-- Começar o loop da batalha
+while player.health > 0 and boss.health > 0 do
+	-- Mostrar ações do jogador
+	-- TODO
+
+	-- Simular o turno do jogador
+	-- TODO
+
+	-- Simular o turno do boss
+	-- TODO
+end
