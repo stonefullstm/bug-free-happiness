@@ -1,3 +1,7 @@
+-- dependencies
+local player = require("definitions.player")
+local colossus = require("definitions.colossus")
+
 -- header
 print([[
 ================================================================
